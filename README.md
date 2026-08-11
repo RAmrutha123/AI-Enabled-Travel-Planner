@@ -1,9 +1,6 @@
 # Destify AI | Artificial Intelligence-Enabled Travel Planner
 
-> **IEEE Research Paper Implementation**  
-> **Authors**: Akshata C P, Jyotsna A J, Rakshitha V, Vaishnavi D, Shwetha L, Sanjeevakumar M. Hatture  
-> **Department**: Information Science and Engineering, Nagarjuna College of Engineering and Technology, Bengaluru, India  
-> **Tech Stack**: HTML5, Vanilla CSS3 (Glassmorphism), JavaScript (ES6+), Google OAuth 2.0, Firebase Firestore Simulator, Google Places Autocomplete, Google Generative AI (Gemini), Google Maps Navigation  
+**Tech Stack**: HTML5, CSS3, React, JavaScript (ES6+), Vite, Tailwind CSS, Google OAuth 2.0, Google Places Autocomplete, Google Maps.
 
 ---
 
@@ -78,7 +75,6 @@ c:\Users\R.AMRUTHA\Documents\AI-Enable travel\
 
 ---
 
-## 📜 Citation & Credits
+## 📜 Credits
 
-Published work by Department of Information Science and Engineering, Nagarjuna College of Engineering and Technology, Bengaluru, India.
-- **Authors**: Akshata C P, Jyotsna A J, Rakshitha V, Vaishnavi D, Shwetha L, Sanjeevakumar M. Hatture.
+Created and developed as an AI-Enabled Travel Planner Web Application.
